@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+/p[1-4].json
+/p[1-4]_result.json
+challenges_1_to_3/p2/p2_results/
+challenges_1_to_3/p2/p2_fake_results/
+challenges_1_to_3/p2/p2_fake_data.csv
+challenges_1_to_3/p2/p2_fake_model.json
