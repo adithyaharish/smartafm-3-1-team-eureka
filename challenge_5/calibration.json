@@ -1,0 +1,37 @@
+{
+  "image": {
+    "sphere": {
+      "slope": -8.959227246998527,
+      "intercept": 6.868859749166894,
+      "lo": 0.34048303502093186,
+      "hi": 0.50875954768218
+    },
+    "punch": {
+      "slope": -6.785040932233861,
+      "intercept": 10.196383140991836,
+      "lo": 0.9434667076195218,
+      "hi": 1.1644358145442009
+    },
+    "split": 0.7261131276508509,
+    "pitch_nm": 183.55715744435216
+  },
+  "curve": {
+    "sphere": {
+      "slope": -8.1214,
+      "intercept": 6.5686,
+      "lo": 0.338,
+      "hi": 0.527
+    },
+    "punch": {
+      "slope": -4.6318,
+      "intercept": 8.4197,
+      "lo": 0.975,
+      "hi": 1.313
+    },
+    "split": 0.751,
+    "model": "ln(radius_nm) = slope * S/C + intercept, per shape; shape = punch if S/C > split",
+    "protocol": "AC240, free amplitude 15 nm (t_target 0.275 V), autotune at t_percent 0, phase_offset 0, CURVE_SETUP 30 nm at 200 nm/s, S/C median over amplitude bands 0.6-0.7, 0.7-0.8, 0.8-0.9",
+    "fitted_on": "balanced_live_patched trial_00 to trial_10 raw.npz (11 real twin curves, AC240; sphere 10/25/45 nm and punch 10/25/45 nm; 10 lamellar, 1 flat)",
+    "leave_one_out": "shape 11/11; radius median |error| 4.8% (one curve out), 7.8% (whole radius level out, max 43%)"
+  }
+}

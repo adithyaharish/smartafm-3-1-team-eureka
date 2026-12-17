@@ -1,6 +1,6 @@
 # Team Eureka · Virginia Tech | SmartAFM Challenge 3.1
 
-This submission covers the first four tasks in the [official Challenge 3.1 brief on Miro](https://miro.com/app/board/uXjVH5mMH78=/?moveToWidget=3458764686924162189&cot=14). No training or cluster account is required.
+This submission covers all five tasks in the [official Challenge 3.1 brief on Miro](https://miro.com/app/board/uXjVH5mMH78=/?moveToWidget=3458764686924162189&cot=14). No training or cluster account is required.
 
 **For judges** — [Set up once](#set-up-once), [connect to SmartAFM](#run-on-smartafm), then select a challenge below to jump to its command.
 
@@ -10,6 +10,7 @@ This submission covers the first four tasks in the [official Challenge 3.1 brief
 | [Challenge 2: Stable repulsive mode at the lowest force](#challenge-2-stable-repulsive-mode-at-the-lowest-force) | Keep the tip in firm contact with as little force as possible. |
 | [Challenge 3: Fastest attractive-mode scan](#challenge-3-fastest-attractive-mode-scan) | Scan quickly while keeping a light touch. |
 | [Challenge 4: Self-tuning feedback](#challenge-4-self-tuning-feedback) | Adjust feedback gain to track surface steps without ringing. |
+| [Challenge 5: Sample independent tip estimation](#challenge-5-sample-independent-tip-estimation) | Estimate tip shape, radius and half-angle from the assigned scan and an AC approach curve. |
 
 [ARC evaluation results](arc_results/README.md) explain which controllers we selected and how they performed on held-out simulations.
 
@@ -30,7 +31,7 @@ python -m pip install -r requirements.txt
 python check_offline.py
 ```
 
-The optional [offline check](check_offline.py) needs no key. Expect four synthetic scan checks and a replay of all 64 recorded feedback gain decisions. The synthetic scans exercise the code paths only. They do not predict SmartAFM scores.
+The optional [offline check](check_offline.py) needs no key. Expect four synthetic scan checks and a replay of all 64 recorded feedback gain decisions, followed by a replay of the recorded Challenge 5 image and curve. The synthetic scans exercise the code paths only. They do not predict SmartAFM scores.
 
 ## Run on SmartAFM
 
@@ -80,6 +81,24 @@ python challenge_4/run_p4.py --out p4.json
 
 **Output** — `p4.json`. The default frame is 256 points × 64 lines. Read `settled_at_line`, `final_gain` and `run_metrics`. See the [feedback tuning method and recorded example](challenge_4/README.md) for the gain sequence and units.
 
+### Challenge 5: Sample independent tip estimation
+
+Select **AC Mode** in SmartAFM. Leave the assigned sample and scan geometry in place. Run from the repository root.
+
+```sh
+python challenge_5/p5_judge.py --live
+```
+
+**Output** — Open `p5_result.json` inside the new `p5_run_<id>/` directory. Check `shape`, `radius_nm`, `half_angle_deg`, `half_angle_source`, `route` and `confidence`. A prior is a fallback. A catalogue angle is assumed.
+
+**Replay without a key** — Run the estimator on the included [SmartAFM recording](challenge_5/results/p5_twin.json).
+
+```sh
+python challenge_5/replay.py
+```
+
+One AC240 scan produced a spherical tip estimate of **23.992 nm** against a 25 nm reference (4.03% absolute relative error). The 20° half-angle came from the catalogue. See the [method and calibration limits](challenge_5/README.md).
+
 ## Which files should I use?
 
-Use the checked-out files or GitHub's **Code → Download ZIP** for all four tasks. The embedded `smartafm-3-1-team-eureka.zip` is a backup of the first three challenges. The offline check above works with this checkout. The shared runner's older `--fake` option requires a separate simulator.
+Use the checked-out files or GitHub's **Code → Download ZIP** for all five tasks. The embedded `smartafm-3-1-team-eureka.zip` is a backup of the first three challenges. The offline check above works with this checkout. The shared runner's older `--fake` option requires a separate simulator.

@@ -1,4 +1,4 @@
-"""Exercise the four entry points offline. No credentials or hardware required."""
+"""Exercise all five challenges offline. No credentials or hardware required."""
 import contextlib
 import io
 import json
@@ -103,3 +103,4 @@ if __name__ == "__main__":
         scan(3, tmp)
         scan(4, tmp)
         replay()
+        subprocess.run([sys.executable, str(ROOT / "challenge_5/replay.py")], check=True)
