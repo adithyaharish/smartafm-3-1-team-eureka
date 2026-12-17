@@ -1,5 +1,0 @@
-numpy
-gymnasium
-requests
-numba
-scipy>=1.9
