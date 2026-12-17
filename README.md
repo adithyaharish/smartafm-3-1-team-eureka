@@ -2,11 +2,11 @@
 
 **Optimizing AC mode imaging with a Digital Twin** · [Official brief](https://miro.com/app/board/uXjVH5mMH78=/?moveToWidget=3458764686924162189&cot=14)
 
-Both options cover all five challenges. Choose **A** for a single file with embedded models or **B** to inspect individual controllers and replay recordings. Neither requires training.
+**[Explore the live demo and results →](https://reflex-arc-afm.netlify.app/)** · Take the two-minute tour or inspect all five challenges.
 
 ## Set up once
 
-Use Python 3.13 in a fresh environment. The checks below run offline without a key.
+Choose either option. Both cover all five challenges without training. Use Python 3.13 in a fresh environment.
 
 **A · Single file (recommended).** [Download SARK.py](https://raw.githubusercontent.com/adithyaharish/smartafm-3-1-team-eureka/main/SARK.py) and open a terminal in its folder.
 
@@ -42,7 +42,9 @@ $env:AFM_TWIN_KEY = Read-Host "SmartAFM key" -MaskInput
 ```
 </details>
 
-Select the assigned probe and sample in AC Mode. Use zero phase offset for challenges 1 and 3. **Run one command from one column at a time.** Live runs change settings. Check them between cases.
+**One file, five live runs.** Run each command in column A once, one at a time. `-p` selects the challenge. Running `python SARK.py` alone or with `--check` only performs offline checks. Column B offers the same tasks as separate scripts.
+
+Before each run, verify the assigned probe, sample and AC Mode settings. Live runs can change them. Challenges 1 and 3 require zero phase offset.
 
 | Challenge | A · Single file | B · By challenge |
 | --- | --- | --- |
@@ -52,7 +54,9 @@ Select the assigned probe and sample in AC Mode. Use zero phase offset for chall
 | 4. Self-tuning feedback | `python SARK.py -p 4 --live` | `python challenge_4/run_p4.py --out p4.json` |
 | 5. Sample independent tip estimation | `python SARK.py -p 5 --live` | `python challenge_5/p5_judge.py --live` |
 
-**Outputs.** A saves `runs/P<number>_<UTC>/result.json`. Replace `--live` with `--status` for a read-only readiness check. B uses the named outputs, `challenges_1_to_3/p2/p2_results/` for challenge 2 and `p5_run_*/p5_result.json` for challenge 5.
+Each **A** run saves its own `runs/P<number>_<UTC>/result.json`. Replace `--live` with `--status` to check readiness without scanning.
+
+**B** uses the named outputs, `challenges_1_to_3/p2/p2_results/` for challenge 2 and `p5_run_*/p5_result.json` for challenge 5.
 
 MaxForce is for scoring only. Challenge 2 can skip imaging if no setting passes confirmation. For challenge 5, check the confidence and half-angle source.
 
