@@ -11,6 +11,8 @@ This submission covers the first four tasks in the [official Challenge 3.1 brief
 | [Challenge 3: Fastest attractive-mode scan](#challenge-3-fastest-attractive-mode-scan) | Scan quickly while keeping a light touch. |
 | [Challenge 4: Self-tuning feedback](#challenge-4-self-tuning-feedback) | Adjust feedback gain to track surface steps without ringing. |
 
+[ARC evaluation results](arc_results/README.md) explain which controllers we selected and how they performed on held-out simulations.
+
 ## Set up once
 
 Use Python 3.13 (tested) in a fresh environment. Run these commands in a terminal.
@@ -44,6 +46,8 @@ The judging commands request only Height, Amplitude and Phase as image channels.
 python challenges_1_to_3/afm31_v61.py run --problem 1 --out p1.json
 ```
 
+The default for AC240 uses a [trained PPO policy](challenges_1_to_3/challenge_1_actor.json) to adjust scan speed, with four protective reflexes. It operates at 8 nN and reports against 10 nN. Keep the checkpoint next to the Python file. Add `--force-fixed` to run the fixed baseline.
+
 **Output** — `p1.json`. Inspect `run_metrics`, `max_force_nN`, `force_source` and the per-line records. The force summary covers the lines after the initial settling line.
 
 ### Challenge 2: Stable repulsive mode at the lowest force
@@ -62,9 +66,11 @@ Use this [recovery controller](challenges_1_to_3/p2/README.md) with its bundled 
 python challenges_1_to_3/afm31_v61.py run --problem 3 --out p3.json
 ```
 
+For AC240 the controller starts at 2 lines/s, a 20 nm tap and a 0.85 setpoint ratio. Fixed settings with reflexes beat the learned policies on acceptable images per unit time in our simulation.
+
 **Output** — `p3.json`. Read `simulated_scan_time_s` alongside `repulsive_share` and `run_metrics`. The simulated time sums the post-settling lines. `wall_s` tracks elapsed execution time.
 
-The image-quality and scan-speed controllers share the [scan runner](challenges_1_to_3/afm31_v61.py). This checkout defaults to fixed settings with reflexes. The `tuner` field records the selected policy. [ARC training](challenges_1_to_3/README.md) is optional.
+The image-quality and scan-speed controllers share the [scan runner](challenges_1_to_3/afm31_v61.py). For both tasks, the AC160 and AC55 probe classes use dedicated fixed starts with reflexes. Probe rules take priority. Check `tuner`, `start`, `operating_limit_nN` and `score_limit_nN` in the output. Use a clean checkout without an external `AFM31_WEIGHTS` override or a separate `afm31_weights.json` to reproduce these defaults. [ARC training](challenges_1_to_3/README.md) is optional.
 
 ### Challenge 4: Self-tuning feedback
 

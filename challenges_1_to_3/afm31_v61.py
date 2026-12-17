@@ -6060,12 +6060,20 @@ def choose_tuner(prob: dict, stiff: bool, force_fixed: bool, log, weights: str |
     """(policy, start settings, note). The single weights file (afm31_weights.json, see
     weights.py) wins when present; else the per-run files of the folder version."""
     task = prob["task"]
+    C.set_policy_interface(1, "full")  # reset history/actions between scans
     W = load_weights(weights)
     if W is not None:
         e = W["problems"][str(task)]
         rule = fixed_rule(task, stiff, mid, soft)
         if rule is not None:
             return HoldPolicy(), rule[0], rule[1]
+        # Preserve probe rules and explicit weights. ARC selected the speed-only
+        # checkpoint for task 1 and the existing fixed+reflex settings for task 3.
+        if task == 1 and not force_fixed and W.get("_source") == "embedded in this file":
+            path = os.path.join(_W_HERE, "challenge_1_actor.json")
+            actor = NumpyActor(path)
+            actor.operating_limit_nN = 8.0
+            return actor, dict(e["fixed"]), "PPO R1 seed 1 (175000 steps) + reflexes"
         if not force_fixed and e.get("use") == "ppo" and e.get("actor"):
             return NumpyActor(e["actor"]), e.get("start"), f"PPO tuner from {W.get('_source', 'weights file')} (seed {e.get('seed')})"
         why = "forced" if force_fixed else f"{W.get('_source', 'weights file')} says {e.get('use')!r}"
@@ -6138,7 +6146,8 @@ def run_main(argv=None):
                       quiet_ringing_nm=QUIET_RINGING_NM,
                       scan_size_m=float(sc.get("scan_size", 1e-6)))   # tip-speed cap (C.TIP_SPEED_MAX)
     beu = OursUnits(be, KI_PER_TWIN_GAIN)
-    loop = LineLoop(task, limit, inst, lines, start)
+    operating_limit = getattr(pol, "operating_limit_nN", limit)
+    loop = LineLoop(task, operating_limit, inst, lines, start, score_limit_nN=limit, crash_feedback=False)
     t0 = time.time()
     obs = loop.begin(beu)                              # engage + one settling line (line 0)
     if loop.settle_out is not None:                    # ringing noise floor of THIS sample (see QUIET_RINGING_NM)
@@ -6166,7 +6175,7 @@ def run_main(argv=None):
     be.withdraw()
     f = np.array([o["max_f"] for o in outs])
     f1 = np.array([o["max_f_no_px0"] for o in outs])   # pixel 0 = twin line-start transient (2026-12-16)
-    summary = {"problem": a.problem, "tuner": note, "start": start, "probe": pf, "points": points, "lines": lines,
+    summary = {"problem": a.problem, "operating_limit_nN": operating_limit, "score_limit_nN": limit, "tuner": note, "start": start, "probe": pf, "points": points, "lines": lines,
                "force_source": ("MaxForce model channel (test mode)" if a.model_channels else
                                 "ESTIMATE (MaxForce not read; organisers 16 Dec): the force numbers below are estimates"),
                "invols_m_per_V": be.invols, "f0": f0, "Q": Q, "twin_critical_gain_used": crit,

@@ -57,6 +57,15 @@ def scan(problem, tmp):
         assert len(result["lines"]) == 64 and math.isfinite(result["final_gain"])
     else:
         assert result["problem"] == problem and result["force_source"].startswith("ESTIMATE")
+        assert result["score_limit_nN"] == 10
+        assert result["operating_limit_nN"] == (8 if problem == 1 else 10)
+        if problem == 1:
+            assert "PPO R1 seed 1" in result["tuner"]
+            assert result["start"] == {"setpoint": 0.6, "A0_nm": 20, "rate": 1}
+        else:
+            assert "fixed grid settings" in result["tuner"] and "reflexes" in result["tuner"]
+            assert result["start"] == {"setpoint": 0.85, "A0_nm": 20, "rate": 2}
+        print(result["tuner"])
         assert len(result["line_records"]) == result["lines"] - 1 == 23
     print(f"P{problem} passed (synthetic scan)")
 
