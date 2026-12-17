@@ -1,13 +1,15 @@
 # Team Eureka · Virginia Tech | SmartAFM Challenge 3.1
 
-Choose a task below to run one controller on the SmartAFM digital twin. All four run from this checkout without training or a cluster account.
+This submission covers the first four tasks in the [official Challenge 3.1 brief on Miro](https://miro.com/app/board/uXjVH5mMH78=/?moveToWidget=3458764686924162189&cot=14). No training or cluster account is required.
 
-| Task | What the controller does | Where to look after a run |
-| --- | --- | --- |
-| [P1 · Height fidelity](#p1) | Track surface height under the 10 nN force cap | `p1.json` · scan metrics and estimated force |
-| [P2 · Repulsive imaging](#p2) | Search for low-force contact and confirm it before imaging | [P2 folder](challenges_1_to_3/p2/) → `p2_results/` · confirmation and outcome |
-| [P3 · Scan speed](#p3) | Scan quickly while maintaining attractive operation | `p3.json` · scan time and repulsive fraction |
-| [P4 · Feedback gain](#p4) | Tune integral gain between lines to improve tracking and limit ringing | `p4.json` · gain history, settling and scan metrics |
+**For judges** — [Set up once](#set-up-once), [connect to SmartAFM](#run-on-smartafm), then select a challenge below to jump to its command.
+
+| Challenge | Goal |
+| --- | --- |
+| [Challenge 1: Best image under a maximum force](#challenge-1-best-image-under-a-maximum-force) | Capture surface detail under the 10 nN force limit. |
+| [Challenge 2: Stable repulsive mode at the lowest force](#challenge-2-stable-repulsive-mode-at-the-lowest-force) | Keep the tip in firm contact with as little force as possible. |
+| [Challenge 3: Fastest attractive-mode scan](#challenge-3-fastest-attractive-mode-scan) | Scan quickly while keeping a light touch. |
+| [Challenge 4: Self-tuning feedback](#challenge-4-self-tuning-feedback) | Adjust feedback gain to track surface steps without ringing. |
 
 ## Set up once
 
@@ -26,7 +28,7 @@ python -m pip install -r requirements.txt
 python check_offline.py
 ```
 
-The optional [offline check](check_offline.py) needs no key. Expect four synthetic scan checks and a replay of all 64 recorded P4 gain decisions. The synthetic scans exercise the code paths only. They do not predict SmartAFM scores.
+The optional [offline check](check_offline.py) needs no key. Expect four synthetic scan checks and a replay of all 64 recorded feedback gain decisions. The synthetic scans exercise the code paths only. They do not predict SmartAFM scores.
 
 ## Run on SmartAFM
 
@@ -34,42 +36,44 @@ Set `AFM_TWIN_KEY` in your terminal environment using your own SmartAFM credenti
 
 Select your probe and sample in SmartAFM before each run. **Run one command at a time.** These commands acquire scans and change settings. Check the settings before starting another task. Rename previous output files if you want to keep them.
 
-The judging commands request only Height, Amplitude and Phase as image channels. Keep `--model-channels`, `--use-force` and `--check-force` off. MaxForce is reserved for evaluation. P1 and P3 report **estimated** forces. Use the twin's scoring data to verify any force limit.
+The judging commands request only Height, Amplitude and Phase as image channels. Keep `--model-channels`, `--use-force` and `--check-force` off. MaxForce is reserved for evaluation. The image-quality and scan-speed controllers report **estimated** forces. Use the twin's scoring data to verify any force limit.
 
-### P1
+### Challenge 1: Best image under a maximum force
 
 ```sh
 python challenges_1_to_3/afm31_v61.py run --problem 1 --out p1.json
 ```
 
-Inspect `run_metrics`, `max_force_nN`, `force_source` and the per-line records. The force summary covers the lines after the initial settling line.
+**Output** — `p1.json`. Inspect `run_metrics`, `max_force_nN`, `force_source` and the per-line records. The force summary covers the lines after the initial settling line.
 
-### P2
+### Challenge 2: Stable repulsive mode at the lowest force
 
 ```sh
 python challenges_1_to_3/p2/p2_bandit.py run
 ```
 
+**Output** — A JSON report in `challenges_1_to_3/p2/p2_results/`.
+
 Use this [recovery controller](challenges_1_to_3/p2/README.md) with its bundled model and seed data. It can perform several search and confirmation scans. For `imaged`, compare `image_lines` with `requested_lines`. Exit code 2 with `no_confirmed_setting` means no candidate passed all eight confirmation lines. See the saved `*_skipped.json` report.
 
-### P3
+### Challenge 3: Fastest attractive-mode scan
 
 ```sh
 python challenges_1_to_3/afm31_v61.py run --problem 3 --out p3.json
 ```
 
-Read `simulated_scan_time_s` alongside `repulsive_share` and `run_metrics`. The simulated time sums the post-settling lines. `wall_s` tracks elapsed execution time.
+**Output** — `p3.json`. Read `simulated_scan_time_s` alongside `repulsive_share` and `run_metrics`. The simulated time sums the post-settling lines. `wall_s` tracks elapsed execution time.
 
-P1 and P3 share the [scan runner](challenges_1_to_3/afm31_v61.py). This checkout defaults to fixed settings with reflexes. The `tuner` field records the selected policy. [ARC training](challenges_1_to_3/README.md) is optional.
+The image-quality and scan-speed controllers share the [scan runner](challenges_1_to_3/afm31_v61.py). This checkout defaults to fixed settings with reflexes. The `tuner` field records the selected policy. [ARC training](challenges_1_to_3/README.md) is optional.
 
-### P4
+### Challenge 4: Self-tuning feedback
 
 ```sh
 python challenge_4/run_p4.py --out p4.json
 ```
 
-The default frame is 256 points × 64 lines. Read `settled_at_line`, `final_gain` and `run_metrics`. See the [P4 method and recorded example](challenge_4/README.md) for the gain sequence and units.
+**Output** — `p4.json`. The default frame is 256 points × 64 lines. Read `settled_at_line`, `final_gain` and `run_metrics`. See the [feedback tuning method and recorded example](challenge_4/README.md) for the gain sequence and units.
 
 ## Which files should I use?
 
-Use the checked-out files or GitHub's **Code → Download ZIP** for all four tasks. The embedded `smartafm-3-1-team-eureka.zip` is a historical P1–P3 backup. The offline check above works with this checkout. The shared runner's older `--fake` option requires a separate simulator.
+Use the checked-out files or GitHub's **Code → Download ZIP** for all four tasks. The embedded `smartafm-3-1-team-eureka.zip` is a backup of the first three challenges. The offline check above works with this checkout. The shared runner's older `--fake` option requires a separate simulator.
