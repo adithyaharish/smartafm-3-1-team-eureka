@@ -15,8 +15,7 @@ with a Digital Twin**
 
 Explore how our AFM solution works in the [live interactive exhibit](https://reflex-arc-afm.netlify.app/).
 
-Watch a 2-minute video of our solution in action (coming soon on YouTube).
-<!-- YouTube URL: -->
+Watch a 2-minute video of our solution in action [YouTube Link](https://www.youtube.com/watch?v=hROWWgdBOt8).
 
 Documentation/Write-up [Link](https://github.com/adithyaharish/smartafm-3-1-team-eureka/blob/main/Team_Eureka_Challenge_3.1_documentation.pdf)
 
