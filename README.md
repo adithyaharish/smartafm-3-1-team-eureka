@@ -1,4 +1,4 @@
-# Team Eureka | Autonomous AFM Control
+# Team Eureka | S.A.R.K - Autonomous AFM Control
 
 **Virginia Tech · Machine Learning for Microscopy Hackathon 2026**
 
