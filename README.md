@@ -4,6 +4,9 @@
 
 **Challenge 3.1 — AFM Digital Twin**
 
+[Interactive AFM exhibit](https://reflex-arc-afm.netlify.app/) · 2-minute video (YouTube, coming soon)
+<!-- YouTube URL: -->
+
 All five challenges can be executed through a single Python entry point. All required models and calibration files are included in this repository.
 
 ## 1. Installation
@@ -99,3 +102,12 @@ Recorded SmartAFM evaluation results are available in the [results](results/) di
 - [Challenge 4 — Feedback tuning](results/Challenge_4/RESULTS.md)
 - [Challenge 5 — Blind tip estimation](results/Challenge_5/RESULTS.md)
 - [Recorded runs used in the video demonstration](results/video_runs/)
+
+## Team Eureka
+
+| Name | Email |
+|---|---|
+| Adithya Harish | [adithyaharish@vt.edu](mailto:adithyaharish@vt.edu) |
+| Kirubaharan | [kirubaharan@vt.edu](mailto:kirubaharan@vt.edu) |
+| Ragul Seetharaman | [ragul@vt.edu](mailto:ragul@vt.edu) |
+| Swathiga Devi | [swathigadevic@vt.edu](mailto:swathigadevic@vt.edu) |
