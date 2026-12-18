@@ -110,7 +110,7 @@ Recorded SmartAFM evaluation results are available in the [results](results/) di
 
 | Name | Email |
 |---|---|
-| Adithya Harish | [adithyaharish@vt.edu](mailto:adithyaharish@vt.edu) |
-| Kirubaharan | [kirubaharan@vt.edu](mailto:kirubaharan@vt.edu) |
+| Kirubaharan Natarajana | [kirubaharan@vt.edu](mailto:kirubaharan@vt.edu) |
 | Ragul Seetharaman | [ragul@vt.edu](mailto:ragul@vt.edu) |
 | Swathiga Devi | [swathigadevic@vt.edu](mailto:swathigadevic@vt.edu) |
+| Adithya Harish | [adithyaharish@vt.edu](mailto:adithyaharish@vt.edu) |
