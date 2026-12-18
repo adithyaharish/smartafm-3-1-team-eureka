@@ -4,7 +4,9 @@
 
 **Challenge 3.1 — AFM Digital Twin**
 
-[Interactive AFM exhibit](https://reflex-arc-afm.netlify.app/) · 2-minute video (YouTube, coming soon)
+Explore how our AFM solution works in the [live interactive exhibit](https://reflex-arc-afm.netlify.app/).
+
+Watch a 2-minute video of our solution in action (coming soon on YouTube).
 <!-- YouTube URL: -->
 
 All five challenges can be executed through a single Python entry point. All required models and calibration files are included in this repository.
