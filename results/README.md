@@ -10,8 +10,10 @@ These 17 cases were recorded on the SmartAFM digital twin. The scores in the cam
 | [Challenge 4 — Feedback tuning](Challenge_4/RESULTS.md) | 4 | [Challenge 4](campaign_reports/Challenge_4/RUBRIC.md) |
 | [Challenge 5 — Blind tip estimation](Challenge_5/RESULTS.md) | 5 | [Challenge 5](campaign_reports/Challenge_5/RUBRIC.md) |
 
-Each campaign includes a `summary.json` with run IDs and measurements. Follow each `folder` path from the directory containing the JSON file to inspect the controller's `result.json`.
+Each campaign includes a `summary.json` containing evaluation measurements and references to the corresponding experiment folders. Individual run IDs are available in the campaign summaries or recorded acquisition files. Follow each `folder` path from the directory containing the JSON file to inspect the controller's `result.json`.
 
-The evaluation used Truth and MaxForce after the scans. The controllers did not use these channels for live decisions. Peak-force evaluation excludes the first pixel of each line. Raw run files use SI units. Tables report nm, nN and seconds.
+Evaluation was performed after execution using challenge-specific metrics, including ground-truth surface data, measured forces, feedback performance and known tip geometry. The controllers do not access ground-truth channels for live control decisions.
+
+Judged peak-force evaluation excludes the first pixel of each scan line. Raw run files use SI units. Evaluation tables indicate the units for each measurement.
 
 [Video demonstration notes](video_runs/notes.json) identify one example per challenge. The [recordings](video_runs/) include SmartAFM exports for Challenges 1–4 and the images and estimate for Challenge 5.
