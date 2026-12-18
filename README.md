@@ -2,7 +2,8 @@
 
 **Virginia Tech · Machine Learning for Microscopy Hackathon 2026**
 
-**Challenge 3.1 — AFM Digital Twin**
+**Challenge 3.1 — Optimizing AC mode imaging
+with a Digital Twin**
 
 Explore how our AFM solution works in the [live interactive exhibit](https://reflex-arc-afm.netlify.app/).
 
