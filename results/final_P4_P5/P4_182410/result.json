@@ -1,0 +1,82 @@
+{
+  "problem": 4,
+  "status": "completed",
+  "run_id": "20261217-232430-e12008",
+  "metrics": {
+    "error_rms": 3.856238679244305e-10,
+    "phase_mean": 96.6726300222063,
+    "attractive_fraction": 0.727081298828125,
+    "trace_retrace_rms": 1.4092722737549196e-09,
+    "lines": 64,
+    "p4_summary": {
+      "lines_scanned": 64,
+      "settling_line": 18,
+      "tuner_settled_at": 18,
+      "loaded_gain": 5.0,
+      "start_gain": 20.0,
+      "start_reason": "loaded gain 5 is outside the verified range 12..30 of the AC240 class: line 0 starts at 20",
+      "lever_prior": "AC240 class",
+      "final_gain": 16.06215460428809,
+      "ringing_lines": 1,
+      "guard_warnings": 0,
+      "tuner_faults": 0,
+      "gain_limits": [
+        0.0,
+        100.0
+      ],
+      "certificate": {
+        "lock_gain": 16.06215460428809,
+        "lag_us_median_last8": 317.07252784024286,
+        "floor_us": 291.44171892811164,
+        "margin": 1.0879448865673669,
+        "Ki_per_unit_per_s": 253.42898691769452,
+        "kappa_dA_dz": 0.7758137262460394
+      },
+      "knowledge": {
+        "floor_s": 0.0002914417189281116,
+        "G_per_unit": 253.42898691769452,
+        "kappa": 0.7758137262460394,
+        "C_px": 2.6650511554799268,
+        "dt_px": 0.001953125,
+        "C_s": 0.005205178038046732
+      },
+      "error_rms": 3.856238679244305e-10,
+      "trace_retrace_rms": 1.4092722737549196e-09,
+      "seconds": 219.1
+    }
+  },
+  "lines_scanned": 64,
+  "settling_line": 18,
+  "tuner_settled_at": 18,
+  "loaded_gain": 5.0,
+  "start_gain": 20.0,
+  "start_reason": "loaded gain 5 is outside the verified range 12..30 of the AC240 class: line 0 starts at 20",
+  "lever_prior": "AC240 class",
+  "final_gain": 16.06215460428809,
+  "ringing_lines": 1,
+  "guard_warnings": 0,
+  "tuner_faults": 0,
+  "gain_limits": [
+    0.0,
+    100.0
+  ],
+  "certificate": {
+    "lock_gain": 16.06215460428809,
+    "lag_us_median_last8": 317.07252784024286,
+    "floor_us": 291.44171892811164,
+    "margin": 1.0879448865673669,
+    "Ki_per_unit_per_s": 253.42898691769452,
+    "kappa_dA_dz": 0.7758137262460394
+  },
+  "knowledge": {
+    "floor_s": 0.0002914417189281116,
+    "G_per_unit": 253.42898691769452,
+    "kappa": 0.7758137262460394,
+    "C_px": 2.6650511554799268,
+    "dt_px": 0.001953125,
+    "C_s": 0.005205178038046732
+  },
+  "error_rms": 3.856238679244305e-10,
+  "trace_retrace_rms": 1.4092722737549196e-09,
+  "seconds": 219.1
+}

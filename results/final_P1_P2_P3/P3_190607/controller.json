@@ -1,0 +1,15 @@
+{
+  "problem": 3,
+  "selected": "fixed+reflex@10",
+  "used": "fixed + reflex (probe override)",
+  "override": "stiff lever (AC55 class): fixed rule {'setpoint': 0.9, 'A0_nm': 1.0, 'rate': 1.0} + reflexes",
+  "start": {
+    "setpoint": 0.9,
+    "A0_nm": 1.0,
+    "rate": 1.0
+  },
+  "operating_limit_nN": 10.0,
+  "force_source": "estimated",
+  "lines_requested": 32,
+  "held_twin_gain": 30.0
+}

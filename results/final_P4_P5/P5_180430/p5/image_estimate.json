@@ -1,0 +1,92 @@
+{
+  "edges": {
+    "status": "estimated",
+    "shape": "sphere",
+    "radius_nm": 33.0,
+    "half_angle_deg": 20.0,
+    "half_angle_source": "catalogue",
+    "shape_confident": false,
+    "confidence": "high",
+    "evidence": {
+      "classify": {
+        "relief_nm": 14.520687976471436,
+        "oned_share": 0.9979296758084939,
+        "profile_relief_nm": 11.276076405941637,
+        "plateau_share": 0.921875,
+        "facet_slope_px": 0.00241051623106614,
+        "facet_spread": 0.02521161057700283
+      },
+      "fits": {
+        "sphere": {
+          "shape": "sphere",
+          "radius_nm": 33.0,
+          "half_angle_deg": 20.0,
+          "cost": 3.2973666816282012,
+          "chi2_per_point": 0.6594733363256402,
+          "angle_lo": 5.0,
+          "angle_hi": 45.0,
+          "radius_lo": 30.0,
+          "radius_hi": 35.0,
+          "angle_data_only": 5.0
+        },
+        "punch": {
+          "shape": "punch",
+          "radius_nm": 16.0,
+          "half_angle_deg": 24.5,
+          "cost": 0.6725363031340509,
+          "chi2_per_point": 0.09400726062681017,
+          "angle_lo": 19.0,
+          "angle_hi": 45.0,
+          "radius_lo": 15.0,
+          "radius_hi": 17.5,
+          "angle_data_only": 35.5
+        }
+      },
+      "s": [
+        3.0,
+        4.5,
+        6.0,
+        7.5,
+        9.0
+      ],
+      "w": [
+        16.489044546795757,
+        17.670116828560698,
+        18.836960256051388,
+        19.90404028384085,
+        20.90817891665374
+      ],
+      "sigma_nm": 1.964234171020956,
+      "wedged": false,
+      "pitch_nm": 199.97979454027387,
+      "pitch_measured": true,
+      "depth_nm": 11.076983552626984,
+      "tr_spread_nm": 0.16128084204191212,
+      "span_nm": 6.0,
+      "wall_px": 2.2625967973672867
+    },
+    "sample_class": "grooves",
+    "radius_alt": {
+      "punch": 16.5
+    },
+    "shape_basis": "none",
+    "radius_range_nm": [
+      30.0,
+      35.0
+    ],
+    "reason": "groove walls give the tip profile (5 depths, pitch 200 nm): sphere fits, chi2/pt 0.66"
+  },
+  "ladder": {
+    "status": "prior",
+    "shape": "sphere",
+    "radius_nm": 25.0,
+    "half_angle_deg": 20.0,
+    "half_angle_source": "catalogue",
+    "confidence": "prior",
+    "route": "e_prior",
+    "reason": "superseded by the edge-profile estimate; catalogue radius of the AC240 probe",
+    "warnings": [],
+    "diagnostics": {},
+    "image_used": 1
+  }
+}

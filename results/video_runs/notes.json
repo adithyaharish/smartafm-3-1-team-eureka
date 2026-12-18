@@ -1,0 +1,22 @@
+{
+ "P1": {
+  "run_id": "20261217-211415-9dacf2",
+  "note": "AC240 lamellar 1 um, 256 x 256. Height vs Truth 3.11 nm (tip-shape limit 2.71 nm); MaxForce 2.7 nN, 0 of 256 lines over 10 nN. Default operator on the same sample: 129 nN, every line over the cap."
+ },
+ "P4": {
+  "run_id": "20261217-231834-611a03",
+  "note": "AC240 lamellar 1 um, judge leaves gain 80. Line 0 at 20 (safe start), settled at line 1, final gain 27.2, no ringing; error_rms 0.080 nm, trace-retrace 0.23 nm (fixed gain 20: 0.106 / 0.276 nm). Before the fix, gain 80 on line 0 rang at 1654 nN (trace-retrace 25 nm)."
+ },
+ "P5": {
+  "folder": "P5",
+  "note": "AC160 TipCheck 1 um, held-out tip: true punch 30 nm, 20 deg. Estimated punch 27.3 nm (-9 %), half-angle 28.9 deg (TipCheck peaks read ~30 deg). Images in P5/p5/image_*/height.npz; answer in P5/p5/p5_result.json."
+ },
+ "P2": {
+  "run_id": "20261217-235247-0096a9",
+  "note": "Final version. AC160 TipCheck 1 um: search confirmed 186.4 nm, refinement confirmed 172.2 then 165.5 nm on fresh 8-line landings. 100 % repulsive; MaxForce median 103 nN, 99th pct 286 nN (186.4 nm landing: 120 / 367 nN). Scan 0.5 Hz (1 um/s tip-speed cap)."
+ },
+ "P3": {
+  "run_id": "20261217-235659-ff7b30",
+  "note": "Final version. AC160 sinusoidal 1 um: 32 lines in 10.3 s (3.10 Hz, the cantilever/tip-speed cap) against 32 s for the twin's default operator; 100 % attractive; MaxForce 6.9 nN (cap 10); Height vs Truth 0.58 nm on a 3.57 nm RMS surface. Default operator: 20.6 nN (over the cap), 1.25 nm."
+ }
+}

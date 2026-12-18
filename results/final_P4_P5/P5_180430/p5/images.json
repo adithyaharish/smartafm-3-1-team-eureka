@@ -1,0 +1,21 @@
+{
+  "lever": "AC240",
+  "images": [
+    {
+      "image": 1,
+      "set": {
+        "gain": 24.75
+      },
+      "gain": 24.75,
+      "scan_rate": 1.0,
+      "setpoint_ac": 0.8,
+      "mismatch_nm": 1.0963173480149626,
+      "limit_nm": 2.3861456504903362,
+      "relief_nm": 18.354966542233356,
+      "passed": true,
+      "settings_changed_during": false,
+      "accepted": true
+    }
+  ],
+  "scan_time_s": 64.0
+}

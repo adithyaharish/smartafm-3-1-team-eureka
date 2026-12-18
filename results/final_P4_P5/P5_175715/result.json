@@ -1,0 +1,144 @@
+{
+  "status": "estimated",
+  "shape": "sphere",
+  "radius_nm": 14.0,
+  "half_angle_deg": 20.0,
+  "half_angle_source": "catalogue",
+  "confidence": "high",
+  "route": "g_edges",
+  "reason": "groove walls give the tip profile (5 depths, pitch 200 nm): sphere fits, chi2/pt 0.22",
+  "sample_class": "grooves",
+  "warnings": [
+    "calibrated curve reads 8.6 nm; image radius kept (they disagree)"
+  ],
+  "tip_radius_m": 1.4000000000000001e-08,
+  "methods": {
+    "edges": {
+      "status": "estimated",
+      "shape": "sphere",
+      "radius_nm": 14.0,
+      "half_angle_deg": 20.0,
+      "half_angle_source": "catalogue",
+      "shape_confident": false,
+      "confidence": "high",
+      "evidence": {
+        "classify": {
+          "relief_nm": 13.356559449562155,
+          "oned_share": 0.9966001131274977,
+          "profile_relief_nm": 10.280933393502778,
+          "plateau_share": 0.8984375,
+          "facet_slope_px": 0.001411981642718274,
+          "facet_spread": 0.02354472172783062
+        },
+        "fits": {
+          "sphere": {
+            "shape": "sphere",
+            "radius_nm": 14.0,
+            "half_angle_deg": 20.0,
+            "cost": 1.1201276125944712,
+            "chi2_per_point": 0.22402552251889424,
+            "angle_lo": 5.0,
+            "angle_hi": 45.0,
+            "radius_lo": 12.0,
+            "radius_hi": 16.0,
+            "angle_data_only": 45.0
+          },
+          "punch": {
+            "shape": "punch",
+            "radius_nm": 8.0,
+            "half_angle_deg": 25.5,
+            "cost": 2.4350947450088993,
+            "chi2_per_point": 0.42651894900177983,
+            "angle_lo": 33.5,
+            "angle_hi": 45.0,
+            "radius_lo": 6.5,
+            "radius_hi": 9.5,
+            "angle_data_only": 45.0
+          }
+        },
+        "s": [
+          3.0,
+          4.5,
+          6.0,
+          7.5,
+          9.0
+        ],
+        "w": [
+          6.962981855276212,
+          9.131274728408428,
+          10.894679741315457,
+          12.608772637068164,
+          14.831730765241119
+        ],
+        "sigma_nm": 2.619416307284189,
+        "wedged": false,
+        "pitch_nm": 199.97354741221835,
+        "pitch_measured": true,
+        "depth_nm": 10.081470103173729,
+        "tr_spread_nm": 0.10445761456837772,
+        "span_nm": 6.0,
+        "wall_px": 2.0143997209510163
+      },
+      "sample_class": "grooves",
+      "radius_alt": {
+        "punch": 8.5
+      },
+      "shape_basis": "none",
+      "radius_range_nm": [
+        12.0,
+        16.0
+      ],
+      "reason": "groove walls give the tip profile (5 depths, pitch 200 nm): sphere fits, chi2/pt 0.22"
+    },
+    "image_ladder": {
+      "status": "prior",
+      "shape": "sphere",
+      "radius_nm": 25.0,
+      "half_angle_deg": 20.0,
+      "half_angle_source": "catalogue",
+      "confidence": "prior",
+      "route": "e_prior",
+      "reason": "superseded by the edge-profile estimate; catalogue radius of the AC240 probe",
+      "warnings": [],
+      "diagnostics": {},
+      "image_used": 1
+    },
+    "curve": {
+      "status": "estimated",
+      "calibrated": true,
+      "shape": "sphere",
+      "radius_nm": 8.560871244359317,
+      "response": 0.5444132827028066,
+      "beyond_training": true,
+      "confidence": "low",
+      "reason": "calibrated AC240 curve",
+      "diagnostics": {
+        "curve_1": {
+          "t_target_v": 0.275,
+          "free_nm": 14.990250818414097,
+          "free_phase": 90.03211975097656
+        }
+      }
+    }
+  },
+  "restored": true,
+  "images": [
+    {
+      "image": 1,
+      "set": {
+        "gain": 24.75
+      },
+      "gain": 24.75,
+      "scan_rate": 1.0,
+      "setpoint_ac": 0.8,
+      "mismatch_nm": 0.4015923593669861,
+      "limit_nm": 1.69842124932984,
+      "relief_nm": 13.06477884099877,
+      "passed": true,
+      "settings_changed_during": false,
+      "accepted": true
+    }
+  ],
+  "lever_inferred": "AC240",
+  "wall_time_s": 183.1
+}

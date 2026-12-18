@@ -1,0 +1,15 @@
+{
+  "problem": 3,
+  "selected": "fixed+reflex@10",
+  "used": "fixed+reflex@10",
+  "override": null,
+  "start": {
+    "setpoint": 0.85,
+    "A0_nm": 20.0,
+    "rate": 2.0
+  },
+  "operating_limit_nN": 10.0,
+  "force_source": "estimated",
+  "lines_requested": 32,
+  "held_twin_gain": 22.5
+}

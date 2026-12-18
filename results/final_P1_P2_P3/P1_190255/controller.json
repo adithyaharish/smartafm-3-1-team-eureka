@@ -1,0 +1,15 @@
+{
+  "problem": 1,
+  "selected": "ppo:R1:s1",
+  "used": "fixed + reflex (probe override)",
+  "override": "mid lever (AC160 class): fixed rule {'setpoint': 0.85, 'A0_nm': 3.0, 'rate': 1.0} + reflexes",
+  "start": {
+    "setpoint": 0.85,
+    "A0_nm": 3.0,
+    "rate": 1.0
+  },
+  "operating_limit_nN": 7.0,
+  "force_source": "estimated",
+  "lines_requested": 32,
+  "held_twin_gain": 20.0
+}

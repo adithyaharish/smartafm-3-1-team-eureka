@@ -1,0 +1,15 @@
+{
+  "mode": "AC Mode",
+  "scan_size": 1e-06,
+  "aspect": "1:1",
+  "points": 256,
+  "lines": 64,
+  "scan_rate": 1.0,
+  "scan_angle": 0.0,
+  "phase_offset": 0.0,
+  "setpoint_ac": 0.8,
+  "gain": 30.0,
+  "drive_amp": 0.1052630911073505,
+  "drive_freq": 299890.04762444185,
+  "frame": "down"
+}

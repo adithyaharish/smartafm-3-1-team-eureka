@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "7b7a9c6cae13fbba37442f500dcdf3adedc40caadc47c5364d7a9a6ce9d5399e",
+  "engine_sha256": "de64b508a4cc88cf0a73547caa1a6dcdd513d83f2e3d1f0f92712a6da2662969",
+  "p1": {
+    "controller": "ppo:R1:s1",
+    "checkpoint": "p1/runs/R1/v6_t1_L10_s1/best_ckpt/actor.json",
+    "steps": 175000,
+    "start": {
+      "setpoint": 0.6,
+      "A0_nm": 20.0,
+      "rate": 1.0
+    },
+    "limit_nN": 8.0
+  },
+  "p3": {
+    "controller": "fixed+reflex@10",
+    "start": {
+      "setpoint": 0.85,
+      "A0_nm": 20.0,
+      "rate": 2.0
+    },
+    "limit_nN": 10.0
+  },
+  "p2": {
+    "controller": "GP + recovery",
+    "confirmation_lines": 8,
+    "settings": 320,
+    "tasks": 43
+  },
+  "p5": {
+    "controller": "Integrated tip estimator",
+    "source": "AFM_ARC_P5, separate from P123",
+    "default": "assigned image"
+  }
+}

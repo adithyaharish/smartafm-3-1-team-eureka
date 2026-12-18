@@ -1,0 +1,21 @@
+{
+  "lever": "AC160",
+  "images": [
+    {
+      "image": 1,
+      "set": {
+        "gain": 24.0
+      },
+      "gain": 24.0,
+      "scan_rate": 1.0,
+      "setpoint_ac": 0.8,
+      "mismatch_nm": 1.3539757759417586,
+      "limit_nm": 7.914556262278438,
+      "relief_nm": 60.88120201752645,
+      "passed": true,
+      "settings_changed_during": false,
+      "accepted": true
+    }
+  ],
+  "scan_time_s": 64.0
+}

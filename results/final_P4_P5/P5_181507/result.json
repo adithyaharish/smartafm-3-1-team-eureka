@@ -1,0 +1,86 @@
+{
+  "status": "prior",
+  "shape": "sphere",
+  "radius_nm": 7.0,
+  "half_angle_deg": 20.0,
+  "half_angle_source": "catalogue",
+  "confidence": "prior",
+  "route": "e_prior",
+  "reason": "no usable image evidence, prior estimate; catalogue radius of the AC160 probe",
+  "warnings": [],
+  "tip_radius_m": 7.000000000000001e-09,
+  "methods": {
+    "edges": {
+      "status": "none",
+      "shape": null,
+      "radius_nm": null,
+      "half_angle_deg": null,
+      "half_angle_source": "catalogue",
+      "shape_confident": false,
+      "confidence": "low",
+      "evidence": {
+        "classify": {
+          "relief_nm": 12.54700595865188,
+          "oned_share": 0.9935261448536145,
+          "profile_relief_nm": 10.025309848948893,
+          "plateau_share": 0.50390625,
+          "facet_slope_px": 0.006333600310881593,
+          "facet_spread": 0.433277413947053
+        }
+      },
+      "sample_class": "smooth",
+      "reason": "smooth surface: no edge sharper than the tip in this image"
+    },
+    "image_ladder": {
+      "status": "prior",
+      "shape": "sphere",
+      "radius_nm": 7.0,
+      "half_angle_deg": 20.0,
+      "half_angle_source": "catalogue",
+      "confidence": "prior",
+      "route": "e_prior",
+      "reason": "no usable image evidence, prior estimate; catalogue radius of the AC160 probe",
+      "warnings": [
+        "a_trace_retrace: held-out profile error too high for a trapezoid",
+        "b_trace: held-out profile error too high for a trapezoid",
+        "c_retrace: held-out profile error too high for a trapezoid",
+        "d_morphology: poorly resolved image features",
+        "d_raw_tip: one-dimensional surface (directional ratio 0.00), tip not constrained",
+        "shape not resolved by the image, sphere assumed"
+      ],
+      "diagnostics": {},
+      "image_used": 1
+    },
+    "curve": {
+      "status": "shape_only",
+      "calibrated": false,
+      "shape": "sphere",
+      "radius_nm": null,
+      "response": 0.0733764598914099,
+      "confidence": "low",
+      "reason": "uncalibrated curve shape (lever or protocol outside calibration)",
+      "diagnostics": {
+        "attractive_fraction": 1.0
+      }
+    }
+  },
+  "restored": true,
+  "images": [
+    {
+      "image": 1,
+      "set": {
+        "gain": 24.0
+      },
+      "gain": 24.0,
+      "scan_rate": 1.0,
+      "setpoint_ac": 0.8,
+      "mismatch_nm": 0.16859953433367988,
+      "limit_nm": 1.5658290990927526,
+      "relief_nm": 12.044839223790405,
+      "passed": true,
+      "settings_changed_during": false
+    }
+  ],
+  "lever_inferred": "AC160",
+  "wall_time_s": 176.5
+}

@@ -1,0 +1,18 @@
+{
+  "problem": 4,
+  "scan": {
+    "scan_size": 2e-07,
+    "points": 256,
+    "lines": 64,
+    "scan_rate": 1.0,
+    "scan_angle": 0.0,
+    "setpoint_ac": 0.8,
+    "gain": 60.0,
+    "drive_amp": 0.10526309113127943,
+    "drive_freq": 299889.9739731669,
+    "phase_offset": 0.0,
+    "mode": "AC Mode",
+    "frame": "down",
+    "aspect": "1:1"
+  }
+}

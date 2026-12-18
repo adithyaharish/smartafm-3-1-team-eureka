@@ -1,0 +1,73 @@
+{
+  "edges": {
+    "status": "estimated",
+    "shape": "sphere",
+    "radius_nm": 54.0,
+    "half_angle_deg": 32.43140252158838,
+    "half_angle_source": "measured",
+    "shape_confident": false,
+    "confidence": "low",
+    "evidence": {
+      "classify": {
+        "relief_nm": 73.31746843419751,
+        "oned_share": 0.037159462417244334,
+        "peaks_per_row": 13.453125
+      },
+      "u": [
+        7.8125,
+        15.625,
+        23.4375,
+        31.25,
+        39.0625,
+        46.875,
+        54.6875,
+        62.5,
+        70.3125,
+        78.125
+      ],
+      "t": [
+        0.8235048198912409,
+        3.3466989179942175,
+        7.852271721731086,
+        14.658958491509111,
+        23.20692260582291,
+        32.057538845720046,
+        41.3170084812009,
+        48.44527978775659,
+        51.92940832898785,
+        53.265111432665435
+      ],
+      "drop_nm": 53.265111432665435,
+      "slope_ceiling_deg": 32.43140252158838,
+      "slope": 1.5738405636511743,
+      "regime": "highest peaks",
+      "radius_sphere_nm": 54.0,
+      "chi2_per_point": 4.2482362083306,
+      "flat_top_nm": 15.625,
+      "radius_sharpest_nm": 35.0,
+      "angle_used_deg": 32.43140252158838,
+      "have_angle": true,
+      "punch": false,
+      "radius_punch_nm": 26.5
+    },
+    "sample_class": "spikes",
+    "radius_alt": {
+      "punch": 26.5
+    },
+    "shape_basis": "none",
+    "reason": "highest peaks give the tip profile: sphere of 54.0 nm, chi2/pt 4.25; steepest flank 1.57 nm/nm"
+  },
+  "ladder": {
+    "status": "prior",
+    "shape": "sphere",
+    "radius_nm": 25.0,
+    "half_angle_deg": 20.0,
+    "half_angle_source": "catalogue",
+    "confidence": "prior",
+    "route": "e_prior",
+    "reason": "superseded by the edge-profile estimate; catalogue radius of the AC240 probe",
+    "warnings": [],
+    "diagnostics": {},
+    "image_used": 1
+  }
+}

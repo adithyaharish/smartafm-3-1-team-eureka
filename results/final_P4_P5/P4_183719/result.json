@@ -1,0 +1,82 @@
+{
+  "problem": 4,
+  "status": "completed",
+  "run_id": "20261217-233739-63feef",
+  "metrics": {
+    "error_rms": 3.5448741262278204e-11,
+    "phase_mean": 105.50892165011174,
+    "attractive_fraction": 1.0,
+    "trace_retrace_rms": 7.60497607954099e-11,
+    "lines": 64,
+    "p4_summary": {
+      "lines_scanned": 64,
+      "settling_line": 3,
+      "tuner_settled_at": 3,
+      "loaded_gain": 30.0,
+      "start_gain": 20.0,
+      "start_reason": "loaded gain 30 is outside the verified range 12..26 of the AC160 class: line 0 starts at 20",
+      "lever_prior": "AC160 class",
+      "final_gain": 20.807358356526347,
+      "ringing_lines": 0,
+      "guard_warnings": 0,
+      "tuner_faults": 0,
+      "gain_limits": [
+        0.0,
+        100.0
+      ],
+      "certificate": {
+        "lock_gain": 20.807358356526347,
+        "lag_us_median_last8": 172.09433290351524,
+        "floor_us": 156.0,
+        "margin": 1.1031688006635592,
+        "Ki_per_unit_per_s": null,
+        "kappa_dA_dz": null
+      },
+      "knowledge": {
+        "floor_s": 0.000156,
+        "G_per_unit": null,
+        "kappa": null,
+        "C_px": 1.8664170332963026,
+        "dt_px": 0.001953125,
+        "C_s": 0.003645345768156841
+      },
+      "error_rms": 3.5448741262278204e-11,
+      "trace_retrace_rms": 7.60497607954099e-11,
+      "seconds": 171.0
+    }
+  },
+  "lines_scanned": 64,
+  "settling_line": 3,
+  "tuner_settled_at": 3,
+  "loaded_gain": 30.0,
+  "start_gain": 20.0,
+  "start_reason": "loaded gain 30 is outside the verified range 12..26 of the AC160 class: line 0 starts at 20",
+  "lever_prior": "AC160 class",
+  "final_gain": 20.807358356526347,
+  "ringing_lines": 0,
+  "guard_warnings": 0,
+  "tuner_faults": 0,
+  "gain_limits": [
+    0.0,
+    100.0
+  ],
+  "certificate": {
+    "lock_gain": 20.807358356526347,
+    "lag_us_median_last8": 172.09433290351524,
+    "floor_us": 156.0,
+    "margin": 1.1031688006635592,
+    "Ki_per_unit_per_s": null,
+    "kappa_dA_dz": null
+  },
+  "knowledge": {
+    "floor_s": 0.000156,
+    "G_per_unit": null,
+    "kappa": null,
+    "C_px": 1.8664170332963026,
+    "dt_px": 0.001953125,
+    "C_s": 0.003645345768156841
+  },
+  "error_rms": 3.5448741262278204e-11,
+  "trace_retrace_rms": 7.60497607954099e-11,
+  "seconds": 171.0
+}

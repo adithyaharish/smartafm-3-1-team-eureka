@@ -1,0 +1,120 @@
+{
+  "status": "estimated",
+  "shape": "punch",
+  "radius_nm": 27.34375,
+  "half_angle_deg": 28.947951633999914,
+  "half_angle_source": "measured",
+  "confidence": "medium",
+  "route": "g_edges",
+  "reason": "highest peaks give the tip profile: punch of 27.3 nm, chi2/pt 1.96; steepest flank 1.81 nm/nm",
+  "sample_class": "spikes",
+  "warnings": [
+    "force curve suggests sphere (S/C 0.6310403582318407), image kept"
+  ],
+  "tip_radius_m": 2.7343750000000003e-08,
+  "methods": {
+    "edges": {
+      "status": "estimated",
+      "shape": "punch",
+      "radius_nm": 27.34375,
+      "half_angle_deg": 28.947951633999914,
+      "half_angle_source": "measured",
+      "shape_confident": true,
+      "confidence": "medium",
+      "evidence": {
+        "classify": {
+          "relief_nm": 66.82829756243791,
+          "oned_share": 0.07215867597215461,
+          "peaks_per_row": 12.578125
+        },
+        "u": [
+          3.90625,
+          7.8125,
+          11.71875,
+          15.625,
+          19.53125,
+          23.4375,
+          27.34375,
+          31.25,
+          35.15625,
+          39.0625
+        ],
+        "t": [
+          0.003026912054338027,
+          0.0054853899200679734,
+          0.01467981292080367,
+          0.03724665020854445,
+          0.07428013759636087,
+          1.9539925233402755,
+          4.964633149029396,
+          8.03568411811284,
+          10.627147162267647,
+          14.396825065432495
+        ],
+        "drop_nm": 14.396825065432495,
+        "slope_ceiling_deg": 28.947951633999914,
+        "slope": 1.8079190340358764,
+        "regime": "highest peaks",
+        "radius_sphere_nm": 75.0,
+        "chi2_per_point": 1.9578896620891952,
+        "flat_top_nm": 54.6875,
+        "radius_sharpest_nm": 17.5,
+        "angle_used_deg": 28.947951633999914,
+        "have_angle": true,
+        "punch": true,
+        "radius_punch_nm": 27.34375
+      },
+      "sample_class": "spikes",
+      "radius_alt": {
+        "sphere": 75.0
+      },
+      "shape_basis": "profile",
+      "reason": "highest peaks give the tip profile: punch of 27.3 nm, chi2/pt 1.96; steepest flank 1.81 nm/nm"
+    },
+    "image_ladder": {
+      "status": "prior",
+      "shape": "sphere",
+      "radius_nm": 7.0,
+      "half_angle_deg": 20.0,
+      "half_angle_source": "catalogue",
+      "confidence": "prior",
+      "route": "e_prior",
+      "reason": "superseded by the edge-profile estimate; catalogue radius of the AC160 probe",
+      "warnings": [],
+      "diagnostics": {},
+      "image_used": 1
+    },
+    "curve": {
+      "status": "shape_only",
+      "calibrated": false,
+      "shape": "sphere",
+      "radius_nm": null,
+      "response": 0.6310403582318407,
+      "confidence": "low",
+      "reason": "uncalibrated curve shape (lever or protocol outside calibration)",
+      "diagnostics": {
+        "attractive_fraction": 1.0
+      }
+    }
+  },
+  "restored": true,
+  "images": [
+    {
+      "image": 1,
+      "set": {
+        "gain": 24.0
+      },
+      "gain": 24.0,
+      "scan_rate": 1.0,
+      "setpoint_ac": 0.8,
+      "mismatch_nm": 1.3539757759417586,
+      "limit_nm": 7.914556262278438,
+      "relief_nm": 60.88120201752645,
+      "passed": true,
+      "settings_changed_during": false,
+      "accepted": true
+    }
+  ],
+  "lever_inferred": "AC160",
+  "wall_time_s": 239.5
+}
