@@ -93,6 +93,9 @@ runs/
 
 Recorded SmartAFM evaluation results are available in the [results](results/) directory.
 
-- [Challenge 1, 2 and 3 results](results/final_P1_P2_P3/)
-- [Challenge 4 and 5 results](results/final_P4_P5/)
+- [Challenge 1 — Image fidelity](results/Challenge_1/RESULTS.md)
+- [Challenge 2 — Stable repulsive imaging](results/Challenge_2/RESULTS.md)
+- [Challenge 3 — Fast attractive imaging](results/Challenge_3/RESULTS.md)
+- [Challenge 4 — Feedback tuning](results/Challenge_4/RESULTS.md)
+- [Challenge 5 — Blind tip estimation](results/Challenge_5/RESULTS.md)
 - [Recorded runs used in the video demonstration](results/video_runs/)
