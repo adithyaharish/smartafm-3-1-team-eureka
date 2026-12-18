@@ -5,6 +5,14 @@
 **Challenge 3.1 — Optimizing AC mode imaging
 with a Digital Twin**
 
+### Controllers and Methods
+
+- **Challenge 1 – Image Quality:** Uses PPO-based reinforcement learning for AC240 and rule-based control for other probes, with protective reflexes to limit imaging force.
+- **Challenge 2 – Stable Repulsive Imaging:** Uses a Gaussian Process bandit to find stable repulsive imaging conditions while minimizing interaction force.
+- **Challenge 3 – Scan Speed:** Uses a probe-specific initial scan speed and protective reflexes to maximize speed while maintaining attractive-mode imaging.
+- **Challenge 4 – Feedback Tuning:** Automatically adjusts integral gain to minimize tracking errors and suppress oscillations.
+- **Challenge 5 – Tip Estimation:** Combines image edge analysis and calibrated approach curves to estimate tip shape and radius.
+
 Explore how our AFM solution works in the [live interactive exhibit](https://reflex-arc-afm.netlify.app/).
 
 Watch a 2-minute video of our solution in action (coming soon on YouTube).
