@@ -18,6 +18,8 @@ Explore how our AFM solution works in the [live interactive exhibit](https://ref
 Watch a 2-minute video of our solution in action (coming soon on YouTube).
 <!-- YouTube URL: -->
 
+Documentation/Write-up [Link](https://github.com/adithyaharish/smartafm-3-1-team-eureka/blob/main/Team_Eureka_Challenge_3.1_documentation.pdf)
+
 All five challenges can be executed through a single Python entry point. All required models and calibration files are included in this repository.
 
 ## 1. Installation
